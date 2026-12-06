@@ -1,0 +1,50 @@
+[
+  {
+    "pair_id": "younis-pair1",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "parse_error": null,
+    "output_file": "results/outputs/younis-pair1__zero_shot.json"
+  },
+  {
+    "pair_id": "younis-pair1",
+    "strategy": "evidence_comparison",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "parse_error": null,
+    "output_file": "results/outputs/younis-pair1__evidence_comparison.json"
+  },
+  {
+    "pair_id": "younis-pair2",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "parse_error": null,
+    "output_file": "results/outputs/younis-pair2__zero_shot.json"
+  },
+  {
+    "pair_id": "younis-pair2",
+    "strategy": "evidence_comparison",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "parse_error": null,
+    "output_file": "results/outputs/younis-pair2__evidence_comparison.json"
+  },
+  {
+    "pair_id": "younis-pair3",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "parse_error": null,
+    "output_file": "results/outputs/younis-pair3__zero_shot.json"
+  },
+  {
+    "pair_id": "younis-pair3",
+    "strategy": "evidence_comparison",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "parse_error": null,
+    "output_file": "results/outputs/younis-pair3__evidence_comparison.json"
+  }
+]

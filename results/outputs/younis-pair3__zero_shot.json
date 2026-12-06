@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A asserts that attention weights do not provide meaningful explanations for model predictions, while Paper B argues that attention can be used as a meaningful explanation when appropriate definitions and evaluation methods are applied.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "The disagreement stems from differing interpretations of what constitutes an explanation. Paper A treats attention weights as direct indicators of feature importance and finds them uncorrelated with other importance measures. Paper B contends that, under alternative definitions and diagnostic tests, attention can yield useful explanatory insights. Thus the conflict arises from divergent conceptual scopes rather than purely empirical contradictions."
+}

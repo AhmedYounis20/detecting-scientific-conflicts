@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether attention weights provide meaningful explanations for model predictions",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A concludes that standard attention modules do not yield meaningful explanations, citing low correlation with gradient-based importance and interchangeable attention distributions. Paper B argues that this conclusion depends on how explanation is defined and presents alternative tests showing attention can be interpreted meaningfully. The disagreement stems from differing definitions and evaluation criteria for what counts as an explanation. Consequently, the papers report opposite stances on the explanatory value of attention."
+}

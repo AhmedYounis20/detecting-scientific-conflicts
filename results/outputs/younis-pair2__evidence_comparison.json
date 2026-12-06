@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that Neural Collaborative Filtering (NCF) with deep neural networks yields significant improvements over state-of-the-art recommendation methods, while Paper B reports that most recent neural recommendation approaches, including deep models, fail to consistently outperform simple heuristics or well-tuned linear baselines.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Both papers address the same scientific question of whether deep neural architectures improve top‑n recommendation performance. Paper A presents experimental results showing large gains using NCF on two datasets, whereas Paper B’s systematic replication finds that many neural methods do not surpass basic baselines and are hard to reproduce. The disagreement stems from differences in evaluation protocols, baseline selection, and reproducibility practices, leading to opposite conclusions about the effectiveness of deep models."
+}

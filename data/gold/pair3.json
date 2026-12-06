@@ -1,0 +1,21 @@
+{
+  "pair_id": "younis-pair3",
+  "domain": "natural language processing",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain and Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/N19-1357"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe and Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/D19-1002"
+  },
+  "conflicting_claim": "Attention weights are not explanations of model predictions, because very different weights can yield the same prediction.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Abstract, Figure 1, Table 2, and Section 4.2.2: attention weights are often only weakly correlated with gradient and leave-one-out feature importance, and an adversarially constructed attention distribution can attend to different tokens while leaving the prediction essentially unchanged (Figure 1, both predictions 0.01). The authors conclude that standard attention modules do not provide meaningful explanations.",
+  "evidence_b": "Abstract and Section 2: the claim depends on the definition of explanation and on a test that detaches attention from the rest of the model. Alternative tests (a uniform-weights baseline, seed variance, a frozen-weight diagnostic, and end-to-end adversarial training) still find useful signal. Consistent adversaries are less extreme than Jain and Wallace's per-instance adversaries (Figure 2) and do not pass the diagnostic, so the original weights are not shown to be useless as evidence of word importance.",
+  "explanation": "Both papers ask whether attention weights explain predictions. Jain and Wallace treat alternative weights that preserve the output as evidence that attention is not an explanation. Wiegreffe and Pinter argue that this test is too loose: many of those alternatives are not distributions the trained model would produce, and under tighter tests the learned weights still carry information about word importance. The papers disagree about what counts as an explanation, not about one shared numerical result."
+}

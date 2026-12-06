@@ -1,0 +1,21 @@
+{
+  "pair_id": "younis-pair1",
+  "domain": "psychology",
+  "paper_a": {
+    "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+    "authors": "Dana R. Carney, Amy J. C. Cuddy, and Andy J. Yap",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.1177/0956797610383437"
+  },
+  "paper_b": {
+    "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+    "authors": "Eva Ranehill, Anna Dreber, Magnus Johannesson, Susanne Leiberg, Sunhae Sul, and Roberto A. Weber",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1177/0956797614553946"
+  },
+  "conflicting_claim": "Expansive high-power postures increase financial risk-taking.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Results section, gambling task: 86.36% of high-power posers took the risky bet versus 60% of low-power posers, chi-square(1, N = 42) = 3.86, p < .05, phi = .30. The same section reports a testosterone increase, F(1, 39) = 4.29, p < .05, r = .34 (Figure 3), and a cortisol decrease, F(1, 38) = 7.45, p < .02, r = .43 (Figure 4).",
+  "evidence_b": "Results, Figure 1: no significant effect of pose on risk-taking in the gain domain (mean difference = -0.033, 95% CI [-0.085, 0.019], t(198) = -1.245, p = .215, Cohen's d = -0.176). Testosterone change was also nonsignificant (t(196) = -1.405, p = .162) and so was cortisol (t(196) = -1.101, p = .272). Self-reported feelings of power did differ (mean difference = 0.245, t(193) = 2.399, p = .017).",
+  "explanation": "Ranehill et al. repeated the power-posing question in a much larger sample and did not find the financial risk-taking effect, or the hormone effects, reported by Carney et al. The disagreement is a replication failure on those outcomes. It is not a rejection of every Carney result: feelings of power still increased. Pose duration, experimenter blinding, and the number of gambles also differ, but both papers test the same risk-taking claim."
+}

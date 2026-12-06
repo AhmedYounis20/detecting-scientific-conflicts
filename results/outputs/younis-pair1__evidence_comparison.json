@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Power posing leads to changes in hormone levels (testosterone, cortisol) and increased risk tolerance.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that brief high‑power poses raise testosterone, lower cortisol, and increase risk‑taking, whereas Paper B, using a larger sample and blinded design, finds no hormonal or behavioral effects despite replicating the self‑report feeling of power. The two studies address the same scientific question with similar tasks but arrive at opposite conclusions about physiological and risk‑taking outcomes. This discrepancy suggests that the original effect may not be robust across samples and methodological controls."
+}

@@ -1,0 +1,32 @@
+{
+  "younis-pair1|zero_shot": {
+    "claim_match": "yes",
+    "explanation_score": 5,
+    "notes": "Correct type. Names the hormone and risk-taking disagreement, the larger blinded sample, and the replicated feelings of power."
+  },
+  "younis-pair1|evidence_comparison": {
+    "claim_match": "yes",
+    "explanation_score": 3,
+    "notes": "The claim covers hormones and risk tolerance, and the explanation keeps the replicated feelings of power. It then calls the replication opposite findings."
+  },
+  "younis-pair2|zero_shot": {
+    "claim_match": "partial",
+    "explanation_score": 4,
+    "notes": "Correct type. Attributes the disagreement to baselines and evaluation. The claim is still NCF in general, not NeuMF on MovieLens and Pinterest."
+  },
+  "younis-pair2|evidence_comparison": {
+    "claim_match": "partial",
+    "explanation_score": 4,
+    "notes": "Correct type. The explanation uses the abstract's point that simple methods often win and that evaluation and baselines differ. It still does not name NeuMF, MovieLens, or Pinterest."
+  },
+  "younis-pair3|zero_shot": {
+    "claim_match": "yes",
+    "explanation_score": 4,
+    "notes": "Correct type. States both positions. Does not use the abstract's example that different attention distributions can yield the same prediction."
+  },
+  "younis-pair3|evidence_comparison": {
+    "claim_match": "partial",
+    "explanation_score": 4,
+    "notes": "Correct type. The claim field is the shared question. The explanation mentions interchangeable attention distributions, but it does not say that those distributions yield the same prediction."
+  }
+}

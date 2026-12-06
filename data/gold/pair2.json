@@ -1,0 +1,21 @@
+{
+  "pair_id": "younis-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, and Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://doi.org/10.1145/3038912.3052569"
+  },
+  "paper_b": {
+    "title": "Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recommendation Approaches",
+    "authors": "Maurizio Ferrari Dacrema, Paolo Cremonesi, and Dietmar Jannach",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.1145/3298689.3347058"
+  },
+  "conflicting_claim": "NeuMF outperforms collaborative-filtering baselines on MovieLens and Pinterest.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 4.2, Figure 4: NeuMF has the best HR@10 and NDCG@10 on both MovieLens and Pinterest. The average relative improvement is about 4.5% over eALS and 4.9% over BPR. ItemKNN is included, but only the neighborhood size is varied.",
+  "evidence_b": "Section 3.5, Table 6: on Pinterest, ItemKNN and RP3beta beat NeuMF on HR@5, NDCG@5, HR@10, and NDCG@10 (ItemKNN HR@10 0.8744 versus NeuMF 0.8719; RP3beta HR@10 0.8740 versus 0.8719). On MovieLens 1M, neighborhood methods do not beat NeuMF, but the linear method SLIM does (HR@10 0.7161 versus 0.7120; NDCG@10 0.4470 versus 0.4369). The authors also report that the original code selected the number of epochs from the test set.",
+  "explanation": "He et al. conclude that NeuMF is the strongest method on both datasets relative to the baselines they tuned. Ferrari Dacrema et al. can reproduce those original numbers, but properly tuned non-neural methods beat NeuMF: neighbor and graph methods on Pinterest, and SLIM on MovieLens. The disagreement comes from baseline strength and from how training epochs were chosen, not from a failure to rerun the published NeuMF scores."
+}
